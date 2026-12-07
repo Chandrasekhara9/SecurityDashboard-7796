@@ -1,0 +1,1 @@
+Approved: Bastion dashboard only, match the clip, synthetic data. Reference frames reviewed for all four tabs. Build React frontend with local demo state; verify build and test navigation/controls in Chrome before delivery.
